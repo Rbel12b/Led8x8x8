@@ -1,0 +1,34 @@
+{
+    "configurations": [
+        {
+            "name": "Arduino",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "~/.platformio/packages/framework-arduino-avr/cores/arduino",
+                "~/.platformio/packages/framework-arduino-avr/variants/standard",
+                "~/.platformio/packages/framework-arduino-avr/libraries/EEPROM/src",
+                "~/.platformio/packages/framework-arduino-avr/libraries/HID/src",
+                "~/.platformio/packages/framework-arduino-avr/libraries/SPI/src",
+                "~/.platformio/packages/framework-arduino-avr/libraries/SoftwareSerial/src",
+                "~/.platformio/packages/framework-arduino-avr/libraries/Wire/src",
+                ""
+            ],
+            "defines": [
+                "ARDUINO_AVR_UNO",
+                "F_CPU=16000000L",
+                "ARDUINO_ARCH_AVR",
+                "ARDUINO=10808",
+                "__AVR_ATmega328P__",
+                ""
+            ],
+            "cStandard": "gnu11",
+            "cppStandard": "gnu++11",
+            "compilerPath": "~/.platformio/packages/toolchain-atmelavr/bin/avr-gcc",
+            "compilerArgs": [
+                "-mmcu=atmega328p",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
